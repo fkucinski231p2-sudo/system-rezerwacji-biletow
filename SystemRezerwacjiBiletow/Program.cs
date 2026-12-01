@@ -46,9 +46,20 @@
 					   $"Wolne miejsca: {WolneMiejsca()} | " +
 					   $"Zarezerwowane: {ZarezerwowaneMiejsca}";
 			}
+
 		}
 
-		static void Main(string[] args)
+		class SystemRezerwacji
+		{
+			public List<Wydarzenie> Wydarzenia = new List<Wydarzenie>();
+
+			public void DodajWydarzenie(Wydarzenie wydarzenie)
+			{
+				Wydarzenia.Add(wydarzenie);
+			}
+
+
+			static void Main(string[] args)
         {
             Console.WriteLine("Hello, World!");
         }
